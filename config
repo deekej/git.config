@@ -193,20 +193,26 @@
 
 # ------------------------------------
 
-[includeIf "gitdir:/var/home/deekej/**"]
+[includeIf "gitdir:*/home/deekej/**"]
   path = ~/.config/git/profiles/deekej
 
-[includeIf "gitdir:/var/home/deekej/devel/fedora/**"]
+[includeIf "gitdir:*/home/deekej/devel/fedora/**"]
   path = ~/.config/git/profiles/fedora
 
 # ------------------------------------
 
-[includeIf "gitdir:/var/home/deekej/etera/**"]
+[includeIf "gitdir*/home/deekej/etera/**"]
   path = ~/.config/git/profiles/redhat
 
-[includeIf "gitdir:/var/home/deekej/devel/redhat/**"]
+[includeIf "gitdir:*/home/deekej/devel/redhat/**"]
   path = ~/.config/git/profiles/redhat
 
-[includeIf "gitdir:/var/home/deekej/.password-store/redhat/**"]
+[includeIf "gitdir:*/home/deekej/devel/konflux/**"]
+  path = ~/.config/git/profiles/redhat
+
+[includeIf "gitdir:*/home/deekej/devel/etera/**"]
+  path = ~/.config/git/profiles/redhat
+
+[includeIf "gitdir:*/home/deekej/.password-store/redhat/**"]
   path = ~/.config/git/profiles/redhat
 
