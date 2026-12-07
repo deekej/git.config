@@ -90,6 +90,7 @@
 
 [init]
   defaultBranch = main                    # To follow the new naming convention
+  defaultObjectFormat = sha256            # To use the new more & secure standard
   #templatedir = ~/.config/git/templates   # Directory for global templates.
 
 [log]
