@@ -1,4 +1,4 @@
-# vi: fi/etype=gitconfig
+# vim: filetype=gitconfig
 [user]
   name = Dee'Kej                  # Name used for commit submission.
   email = devel@deekej.io         # An e-mail to be used for commit submission.
