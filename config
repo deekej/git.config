@@ -47,7 +47,7 @@
 
 [core]
   quotepath = true                                # Use "" quoting for path.
-  editor = gvim --nofork                          # Favorite editor for editing commit msgs etc.
+  editor = neovide --no-fork                       # Favorite editor for editing commit msgs etc.
 
   # Path to file containing types of files to ignore:
   excludesfile = ~/.config/git/ignore.global
