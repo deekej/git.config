@@ -27,6 +27,8 @@
   check = checkout
   surr = submodule update --recursive --remote
 
+  lg = !lazygit
+
   set-upstream = remote add upstream
   delete = !git branch -D "$1" && git push --progress --prune --delete origin 2> /dev/null
   sync = !git pull upstream "$(git rev-parse --abbrev-ref HEAD)" && git fetch upstream "refs/tags/*:refs/tags/*" && git push origin --all
@@ -37,9 +39,10 @@
 
   # Commit count between two commits:
   cc = rev-list --count
+
   cp = cherry-pick
-  lg = log --graph --full-history
-  ll = log --graph --full-history --pretty=oneline --abbrev-commit
+  ll = log --graph --full-history
+  lll = log --graph --full-history --pretty=oneline --abbrev-commit
 
   fix-bisect = bisect start --term-old broken --term-new fixed
 
